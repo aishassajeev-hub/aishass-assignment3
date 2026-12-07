@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.quiz-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 560px;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 24px;
+}
+
+.quiz-header h1 {
+  font-size: 1.4rem;
+}
+
+.progress {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.question-text {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  padding: 12px 16px;
+  font-size: 1rem;
+  text-align: left;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.option-btn:disabled {
+  cursor: default;
+}
+
+.option-btn.correct {
+  background: #22c55e;
+  border-color: #16a34a;
+  color: #ffffff;
+}
+
+.option-btn.wrong {
+  background: #ef4444;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+.feedback {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+.feedback.correct-text {
+  color: #16a34a;
+}
+
+.feedback.wrong-text {
+  color: #dc2626;
+}
+
+.next-btn,
+.restart-btn {
+  margin-top: 24px;
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.next-btn:hover,
+.restart-btn:hover {
+  background: #2563eb;
+}
+
+.hidden {
+  display: none;
+}
+
+.result {
+  text-align: center;
+}
+
+.result h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.result p {
+  font-size: 1.05rem;
+  color: #4b5563;
+}
